@@ -21,11 +21,13 @@ rules:
   spelling:
     language: "en"
     skipPatterns:
-      - "/\\bgVisor\\b/g" # Google sandboxing technology
       - "/\\bConnpass\\b/g" # Japanese event platform
       - "/\\bDevOps\\b/g" # Development and Operations
+      - "/\\bGPG\\b/g" # GNU Privacy Guard
       - "/\\bJLPT\\b/g" # Japanese Language Proficiency Test
+      - "/\\b[Kk]eyring\\b/g"
       - "/\\bN[1-4]\\b/g" # Japanese Language Proficiency Test Levels
+      - "/\\bgVisor\\b/g" # Google sandboxing technology
 
       - "/\\bKubernetes\\b/g" # Container orchestration platform
       - "/\\bPyCon\\b/g" # Python conference
