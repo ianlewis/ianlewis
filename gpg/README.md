@@ -7,5 +7,5 @@ with:
 gpg --import ian@ianlewis.org.pem.pub
 ```
 
-- Fingerprint: 12C7 4E53 8D98 B426 3669 DEF0 04FF D449 3ADA 4FC8
+- Fingerprint: `12C7 4E53 8D98 B426 3669 DEF0 04FF D449 3ADA 4FC8`
 - Expiration: 2035-01-19
