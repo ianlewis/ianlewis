@@ -8,8 +8,7 @@ languages as well. I am learning [Rust](https://www.rust-lang.org/).
 
 🔭 My current interests are in cloud-native infrastructure, defensive security,
 and developer experience. I most recently worked in Container Security and
-[Software Supply Chain
-Security](https://en.wikipedia.org/wiki/Software_supply_chain).
+[Software Supply Chain Security](https://en.wikipedia.org/wiki/Software_supply_chain).
 
 🗾 I have been based in Tokyo since 2006 and I am fluent in Japanese, passing
 [Japanese-Language Proficiency Test](https://www.jlpt.jp/) (JLPT) N1 in 2013.
@@ -18,23 +17,25 @@ Security](https://en.wikipedia.org/wiki/Software_supply_chain).
 
 ☁️ I was an engineer at [Google Cloud](https://cloud.google.com/) working on
 developer experience for [Kubernetes](https://kubernetes.io/), container
-security, and software supply chain security. While there I founded [Kubernetes
-Meetup Tokyo](https://k8sjp.connpass.com/), one of the largest local Kubernetes
-communities in the world. I was a contributor to the [SLSA](https://slsa.dev/)
-supply chain security framework and the [gVisor](https://gvisor.dev/) container
-sandbox.
+security, and software supply chain security. While there I founded
+[Kubernetes Meetup Tokyo](https://k8sjp.connpass.com/), one of the largest local
+Kubernetes communities in the world. I was a contributor to the
+[SLSA](https://slsa.dev/) supply chain security framework and the
+[gVisor](https://gvisor.dev/) container sandbox.
 
 Prior to Google I focused on developer communities developing
-[Connpass](https://connpass.com), the largest IT meetup event tool in Japan with
-hundreds of thousands of users. I also co-founded and served on the board of
-[PyCon JP](https://www.pycon.jp/), the largest Python event in Japan. During
-this time I was a [Google Developer
-Expert](https://developers.google.com/experts/) specializing in the Python
-language version of [App Engine](https://cloud.google.com/appengine/).
+[Connpass](https://connpass.com), the largest IT meetup event tool in Japan
+impacting hundreds of thousands of developers. I also co-founded and served on
+the board of [PyCon JP](https://www.pycon.jp/), the largest Python event in
+Japan. During this time I was a
+[Google Developer Expert](https://developers.google.com/experts/) specializing
+in the Python language version of
+[App Engine](https://cloud.google.com/appengine/).
 
-📖 I wrote [Perfect Python](https://www.amazon.co.jp/-/en/%E3%83%91%E3%83%BC%E3%83%95%E3%82%A7%E3%82%AF%E3%83%88-Python-%E6%94%B9%E8%A8%822%E7%89%88-PERFECT-5/dp/429711223X/) with other Japanese
-Python community members, and have written articles for [Nikkei Linux
-Magazine](https://info.nikkeibp.co.jp/media/LIN/).
+📖 I wrote
+[Perfect Python](https://www.amazon.co.jp/-/en/%E3%83%91%E3%83%BC%E3%83%95%E3%82%A7%E3%82%AF%E3%83%88-Python-%E6%94%B9%E8%A8%822%E7%89%88-PERFECT-5/dp/429711223X/)
+with other Japanese Python community members, and have written articles for
+[Nikkei Linux Magazine](https://info.nikkeibp.co.jp/media/LIN/).
 
 My resume can be downloaded at the following links:
 
